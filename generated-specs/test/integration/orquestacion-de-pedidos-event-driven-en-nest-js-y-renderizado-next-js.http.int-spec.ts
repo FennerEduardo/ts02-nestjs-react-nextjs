@@ -21,7 +21,8 @@ describe('OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs HTTP applic
   const PAYLOAD: Record<string, unknown> = {};
   const REQUIRED: string[] = [];
   const COMMAND_ROLES: string[] = [];
-  const token = (claims: Record<string, unknown>) => `Bearer ${signJwt({ roles: ROLES, ...claims }, SECRET)}`;
+  // A subject too: the features with @owner give what a caller creates to its `sub`.
+  const token = (claims: Record<string, unknown>) => `Bearer ${signJwt({ sub: 'it-user', roles: ROLES, ...claims }, SECRET)}`;
   const post = (path: string, headers: Record<string, string>, body: unknown = PAYLOAD) =>
     fetch(`${base}${path}`, { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body) });
   const get = (path: string, headers: Record<string, string>) => fetch(`${base}${path}`, { headers });
@@ -91,6 +92,7 @@ describe('OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs HTTP applic
     const res = await post(`/api/v1/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js/${randomUUID()}/process_orquestacion_de_pedidos_event_driven_en_nest_js_y_renderizado_next_js`, { authorization: token({ [TENANT_CLAIM]: tenant, roles: [] }) });
     expect(res.status).toBe(403);
   });
+
 
   it('reports liveness and database readiness without a token', async () => {
     expect((await fetch(`${base}/health`)).status).toBe(200);

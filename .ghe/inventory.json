@@ -1,14 +1,14 @@
 {
   "version": "2",
-  "cliVersion": "3.5.0",
+  "cliVersion": "3.6.0",
   "features": {
     "features/order_orchestration.feature": {
       "checksum": "ad59ab0934df1351e38c14dfd6c84c18496b2595c163c08144ed058019df1508",
       "contracts": {
         "contracts/order-orchestration/ADR-OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs.md": "9ba8fea8e36ec8a0fc7bbdcdb92566e0c008e75a0b765c9184d33db718a0bde6",
-        "contracts/order-orchestration/openapi.json": "939e17de57cf4036d85a3a901eafd0aab9e723e4d092223cb9e8bfa673e73787",
-        "openapi.json": "0aca8bc29a247256ef673775b31166a7e72f786c28269f819df0469268317e12",
-        "contracts.ts": "9922f1165fb6bfd114ace312b4622dd04c0b94a961033441dda66d86f4af01af",
+        "contracts/order-orchestration/openapi.json": "22d6381d47cbcc9c761b0a01448fb4173f5606a7f92f2ec74403980e4050175a",
+        "openapi.json": "5b5be0d056454c82825c4db43a8b548e38a5728eff9c7dba7ceeb0edacf78546",
+        "contracts.ts": "2fe5ad98dd47161147998e1fed51026738f13e8436684c6a1c0cb2db1ea58fdf",
         "contracts/order-orchestration/asyncapi.json": "f95767d032a5cdee4ebc86c078c3f7c617a94c4030303a6d1095ee3d65bf41cb",
         "asyncapi.json": "7daadef72afdede881a9319153b556d2d35874c44e520654a02cb05181e94b72"
       }
@@ -25,9 +25,9 @@
     {
       "filePath": ".env.example",
       "type": "config",
-      "checksum": "7ee4b369f6e88ddac55a9ad4d239cecdc99f4fc856b89e086dbe265c002bc1b6",
+      "checksum": "c5cd11bf7152fad7ab2fc6abc16a0dbf020cecde8c073f8fe16bbc79513eafb3",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-03T13:48:27.038Z"
+      "generatedAt": "2026-11-28T09:47:02.624Z"
     },
     {
       "filePath": "ADR-001-architecture-decisions.md",
@@ -46,9 +46,9 @@
     {
       "filePath": "contracts.ts",
       "type": "contract",
-      "checksum": "9922f1165fb6bfd114ace312b4622dd04c0b94a961033441dda66d86f4af01af",
+      "checksum": "2fe5ad98dd47161147998e1fed51026738f13e8436684c6a1c0cb2db1ea58fdf",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-26T12:42:06.211Z"
+      "generatedAt": "2026-11-28T09:47:02.624Z"
     },
     {
       "filePath": "contracts/order-orchestration/ADR-OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs.md",
@@ -67,9 +67,9 @@
     {
       "filePath": "contracts/order-orchestration/openapi.json",
       "type": "openapi",
-      "checksum": "939e17de57cf4036d85a3a901eafd0aab9e723e4d092223cb9e8bfa673e73787",
+      "checksum": "22d6381d47cbcc9c761b0a01448fb4173f5606a7f92f2ec74403980e4050175a",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-11-28T09:47:02.624Z"
     },
     {
       "filePath": "cucumber.js",
@@ -207,16 +207,16 @@
     {
       "filePath": "openapi.json",
       "type": "openapi",
-      "checksum": "0aca8bc29a247256ef673775b31166a7e72f786c28269f819df0469268317e12",
+      "checksum": "5b5be0d056454c82825c4db43a8b548e38a5728eff9c7dba7ceeb0edacf78546",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-11-28T09:47:02.624Z"
     },
     {
       "filePath": "package.json",
       "type": "config",
-      "checksum": "a306f7ad2196dbca444f1ace2d1818e27bf2657db32c5404bb5dbcca222b86fd",
+      "checksum": "02ae0acd237fc67d854b7a72a5806d9b1e1dca3ed9a8e7ed3a132b48ad1d5b6a",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-26T12:42:06.211Z"
+      "generatedAt": "2026-11-28T09:47:02.624Z"
     },
     {
       "filePath": "prisma/schema.prisma",
@@ -270,9 +270,16 @@
     {
       "filePath": "src/auth/jwt.ts",
       "type": "test",
-      "checksum": "c616076f5310712529a659a165274c8dfa4ee4e739a0346dba430e3412c70e0b",
+      "checksum": "41ab598651025727e3964b0e1df154c565fc590e96042c58969304eff1e2e686",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-26T12:42:06.211Z"
+      "generatedAt": "2026-11-28T09:47:02.624Z"
+    },
+    {
+      "filePath": "src/http/problem.ts",
+      "type": "test",
+      "checksum": "d2f6bf753cb80ca679f7980fd16ab49c8d6744357e46befee0f04871aabe0b9d",
+      "feature": "features/order_orchestration.feature",
+      "generatedAt": "2026-11-28T09:47:02.624Z"
     },
     {
       "filePath": "src/infrastructure/multitenancy/tenant.storage.ts",
@@ -305,9 +312,9 @@
     {
       "filePath": "src/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js.controller.ts",
       "type": "test",
-      "checksum": "76e62ed3260b96ffbf0c196dc4ec1448fd532eb4ab4b355011688b96325d4ed3",
+      "checksum": "9d16ddcecdc24c9442f60fe2fdca9ac1cdc4386c018963d8d5a1af6c449a2deb",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-26T12:42:06.211Z"
+      "generatedAt": "2026-11-28T09:47:02.624Z"
     },
     {
       "filePath": "src/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js.module.ts",
@@ -340,16 +347,16 @@
     {
       "filePath": "src/runtime/command-service.ts",
       "type": "test",
-      "checksum": "472fe8e3a6d0274b2313f2ae0b4a318f7e7f67f0f7c1d624c29caae4f7ed5f2e",
+      "checksum": "9238c71a05e9ae0f56fc27cd9c9f93218697497fe319a96019e251a7f314205b",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-26T12:42:06.211Z"
+      "generatedAt": "2026-11-28T09:47:02.624Z"
     },
     {
       "filePath": "src/runtime/contract.ts",
       "type": "test",
-      "checksum": "907be6538cf0a75a03a5b689d58ff4cedda9bde1dcec84dd4bbf2cbf3c0b005d",
+      "checksum": "021effe9adffc5858bb87351170edda334ce2ed221918568765ff38b2cc4c394",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-26T12:42:06.211Z"
+      "generatedAt": "2026-11-28T09:47:02.624Z"
     },
     {
       "filePath": "src/runtime/inbox-consumer.ts",
@@ -366,11 +373,25 @@
       "generatedAt": "2026-11-26T12:42:06.211Z"
     },
     {
+      "filePath": "src/runtime/money.spec.ts",
+      "type": "test",
+      "checksum": "c060d78143119e9c3e9ad4e4898871f2c7f59c563c02c8cb97348189e2b09458",
+      "feature": "features/order_orchestration.feature",
+      "generatedAt": "2026-11-28T09:47:02.624Z"
+    },
+    {
+      "filePath": "src/runtime/money.ts",
+      "type": "test",
+      "checksum": "c6018e363048b3ed2dfe54e4339f76ecf6867f052bee863835232502b0001e3b",
+      "feature": "features/order_orchestration.feature",
+      "generatedAt": "2026-11-28T09:47:02.624Z"
+    },
+    {
       "filePath": "src/runtime/otel.ts",
       "type": "test",
-      "checksum": "b44de2813b2b54a5af31809c91ac13ab296f17b459a3c460ea012ef0b0254709",
+      "checksum": "e5d5c736766820593c63c5b373fdd48590cffd6f66c8460349aaab35799ad7c4",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-11-28T09:47:02.624Z"
     },
     {
       "filePath": "src/runtime/outbox-relay.ts",
@@ -396,9 +417,9 @@
     {
       "filePath": "src/runtime/schema.ts",
       "type": "test",
-      "checksum": "7d6bcabeb6e11838299ec9cbfef03b28809f57a367b63b6409f3d4a360040b42",
+      "checksum": "29398d1cd3f610a88c54241f92f9e3adb401a12dd7b9f3637b9d49c7bca96c00",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-26T12:42:06.211Z"
+      "generatedAt": "2026-11-28T09:47:02.624Z"
     },
     {
       "filePath": "src/runtime/telemetry.ts",
@@ -410,16 +431,16 @@
     {
       "filePath": "test/integration/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js.http.int-spec.ts",
       "type": "test",
-      "checksum": "05446270bc362c6f6bb7296acaacf91bc1ee546bac8747e2c2318a489f1b3fa6",
+      "checksum": "1613bd81eef6e234957980dd0b897cc85b858c5bcbdf6d5057ce11daa22b2c7c",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-26T12:42:06.211Z"
+      "generatedAt": "2026-11-28T09:47:02.624Z"
     },
     {
       "filePath": "test/integration/runtime.int-spec.ts",
       "type": "test",
-      "checksum": "0a3c8ad1e6e3598bae30c2080a7b55b4301121c1bf4f3b8eb01db34228175f98",
+      "checksum": "d3d07cf6ff614d1fcefbe6de3f57915e99cd564e88b4102dc130b9f59c2019e2",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-26T12:42:06.211Z"
+      "generatedAt": "2026-11-28T09:47:02.624Z"
     },
     {
       "filePath": "test/steps/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js.steps.ts",
