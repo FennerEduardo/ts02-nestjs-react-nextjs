@@ -1,14 +1,14 @@
 {
   "version": "2",
-  "cliVersion": "3.6.0",
+  "cliVersion": "3.7.0",
   "features": {
     "features/order_orchestration.feature": {
       "checksum": "ad59ab0934df1351e38c14dfd6c84c18496b2595c163c08144ed058019df1508",
       "contracts": {
-        "contracts/order-orchestration/ADR-OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs.md": "9ba8fea8e36ec8a0fc7bbdcdb92566e0c008e75a0b765c9184d33db718a0bde6",
+        "contracts/order-orchestration/ADR-OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs.md": "fe529f6005656e7adc2e16233197efad085a615f49b0f9ac0c4548e196836a19",
         "contracts/order-orchestration/openapi.json": "22d6381d47cbcc9c761b0a01448fb4173f5606a7f92f2ec74403980e4050175a",
         "openapi.json": "5b5be0d056454c82825c4db43a8b548e38a5728eff9c7dba7ceeb0edacf78546",
-        "contracts.ts": "2fe5ad98dd47161147998e1fed51026738f13e8436684c6a1c0cb2db1ea58fdf",
+        "contracts.ts": "542e2d3ed8bb2e52f0ca555fe97ceb9180fba40006268cbcb5c6db9160383a49",
         "contracts/order-orchestration/asyncapi.json": "f95767d032a5cdee4ebc86c078c3f7c617a94c4030303a6d1095ee3d65bf41cb",
         "asyncapi.json": "7daadef72afdede881a9319153b556d2d35874c44e520654a02cb05181e94b72"
       }
@@ -32,9 +32,9 @@
     {
       "filePath": "ADR-001-architecture-decisions.md",
       "type": "other",
-      "checksum": "9ba8fea8e36ec8a0fc7bbdcdb92566e0c008e75a0b765c9184d33db718a0bde6",
+      "checksum": "fe529f6005656e7adc2e16233197efad085a615f49b0f9ac0c4548e196836a19",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-12-01T23:27:23.749Z"
     },
     {
       "filePath": "asyncapi.json",
@@ -46,16 +46,16 @@
     {
       "filePath": "contracts.ts",
       "type": "contract",
-      "checksum": "2fe5ad98dd47161147998e1fed51026738f13e8436684c6a1c0cb2db1ea58fdf",
+      "checksum": "542e2d3ed8bb2e52f0ca555fe97ceb9180fba40006268cbcb5c6db9160383a49",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-28T09:47:02.624Z"
+      "generatedAt": "2026-12-01T23:27:23.749Z"
     },
     {
       "filePath": "contracts/order-orchestration/ADR-OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs.md",
       "type": "other",
-      "checksum": "9ba8fea8e36ec8a0fc7bbdcdb92566e0c008e75a0b765c9184d33db718a0bde6",
+      "checksum": "fe529f6005656e7adc2e16233197efad085a615f49b0f9ac0c4548e196836a19",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-12-01T23:27:23.749Z"
     },
     {
       "filePath": "contracts/order-orchestration/asyncapi.json",
@@ -81,16 +81,16 @@
     {
       "filePath": "docker-compose.yml",
       "type": "config",
-      "checksum": "dea1855d79784dafed077fa7b3be8d1fb241af7628e673915eddd2cc09a67ff8",
+      "checksum": "f5f4e1685f77da80eff47a8f77589d874b2d8249623e7d803b93e6a27f25fc01",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-03T13:48:27.038Z"
+      "generatedAt": "2026-12-01T23:27:23.749Z"
     },
     {
       "filePath": "Dockerfile",
       "type": "test",
-      "checksum": "ee4ab0da1eef85e8a03bfda1172eae71a3483c61570b2becb026289f0bac88f2",
+      "checksum": "0ac2d2526508f4420bc0342216212efe53888fc70e4824a5f768c20d263b635f",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-12-01T23:27:23.749Z"
     },
     {
       "filePath": "features/order_orchestration.feature",
@@ -277,9 +277,9 @@
     {
       "filePath": "src/http/problem.ts",
       "type": "test",
-      "checksum": "d2f6bf753cb80ca679f7980fd16ab49c8d6744357e46befee0f04871aabe0b9d",
+      "checksum": "55cf11a8edaa4decebe93c346c18449ad2c7714e5362c70cf3f7daba60fb89e4",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-28T09:47:02.624Z"
+      "generatedAt": "2026-12-01T23:27:23.749Z"
     },
     {
       "filePath": "src/infrastructure/multitenancy/tenant.storage.ts",
