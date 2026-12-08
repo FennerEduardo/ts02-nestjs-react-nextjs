@@ -6,8 +6,8 @@
       "checksum": "ad59ab0934df1351e38c14dfd6c84c18496b2595c163c08144ed058019df1508",
       "contracts": {
         "contracts/order-orchestration/ADR-OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs.md": "fe529f6005656e7adc2e16233197efad085a615f49b0f9ac0c4548e196836a19",
-        "contracts/order-orchestration/openapi.json": "22d6381d47cbcc9c761b0a01448fb4173f5606a7f92f2ec74403980e4050175a",
-        "openapi.json": "5b5be0d056454c82825c4db43a8b548e38a5728eff9c7dba7ceeb0edacf78546",
+        "contracts/order-orchestration/openapi.json": "1aec1fd081b64e950cdd7245be9f50b5fb36430a7d7815fc47805af56bfdcc97",
+        "openapi.json": "4be72318a8248352666935a703f23996bc3d13319825e580518effeae81d2cc3",
         "contracts.ts": "542e2d3ed8bb2e52f0ca555fe97ceb9180fba40006268cbcb5c6db9160383a49",
         "contracts/order-orchestration/asyncapi.json": "f95767d032a5cdee4ebc86c078c3f7c617a94c4030303a6d1095ee3d65bf41cb",
         "asyncapi.json": "7daadef72afdede881a9319153b556d2d35874c44e520654a02cb05181e94b72"
@@ -67,9 +67,9 @@
     {
       "filePath": "contracts/order-orchestration/openapi.json",
       "type": "openapi",
-      "checksum": "22d6381d47cbcc9c761b0a01448fb4173f5606a7f92f2ec74403980e4050175a",
+      "checksum": "1aec1fd081b64e950cdd7245be9f50b5fb36430a7d7815fc47805af56bfdcc97",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-28T09:47:02.624Z"
+      "generatedAt": "2026-12-08T06:47:04.129Z"
     },
     {
       "filePath": "cucumber.js",
@@ -137,9 +137,9 @@
     {
       "filePath": "frontend/lib/auth.ts",
       "type": "test",
-      "checksum": "a4e7c3ed3379c028c1e83060f5f2ac72105a8ef10f632436928f5d7ce64e2151",
+      "checksum": "25b39a3ccd7ea110767045e3df94201b114a8b82bc69231f111954b366924bab",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-26T12:42:06.211Z"
+      "generatedAt": "2026-12-08T06:47:04.129Z"
     },
     {
       "filePath": "frontend/lib/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js-client.test.ts",
@@ -207,9 +207,9 @@
     {
       "filePath": "openapi.json",
       "type": "openapi",
-      "checksum": "5b5be0d056454c82825c4db43a8b548e38a5728eff9c7dba7ceeb0edacf78546",
+      "checksum": "4be72318a8248352666935a703f23996bc3d13319825e580518effeae81d2cc3",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-28T09:47:02.624Z"
+      "generatedAt": "2026-12-08T06:47:04.129Z"
     },
     {
       "filePath": "package.json",
