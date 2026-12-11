@@ -11,12 +11,12 @@ describe('OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs API client'
   });
 
   it('posts the command with the bearer token and idempotency key', async () => {
-    const fetch = fakeFetch(202, { status: 'created', eventType: 'CanonicalOrderCreated', aggregateId: 'agg-1', version: 1 });
+    const fetch = fakeFetch(202, { status: 'created', eventType: 'ProcessOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsCompleted', aggregateId: 'agg-1', version: 1 });
     const client = createOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsClient({ baseUrl: 'https://api.test/', token: 'jwt-1', fetch });
 
     const result = await client.processOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs('agg-1', { amount: 100 }, { idempotencyKey: 'key-1' });
 
-    expect(result).toEqual({ type: 'CanonicalOrderCreated', aggregateId: 'agg-1', version: 1, status: 'created' });
+    expect(result).toEqual({ type: 'ProcessOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsCompleted', aggregateId: 'agg-1', version: 1, status: 'created' });
     const [url, init] = fetch.mock.calls[0];
     expect(url).toBe('https://api.test/api/v1/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js/agg-1/process_orquestacion_de_pedidos_event_driven_en_nest_js_y_renderizado_next_js');
     expect(init?.method).toBe('POST');
@@ -27,7 +27,7 @@ describe('OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs API client'
   });
 
   it('sends a W3C traceparent that starts a new trace per request', async () => {
-    const fetch = fakeFetch(201, { type: 'CanonicalOrderCreated', aggregateId: 'agg-1', version: 1 });
+    const fetch = fakeFetch(201, { type: 'ProcessOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsCompleted', aggregateId: 'agg-1', version: 1 });
     const client = createOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsClient({ fetch });
 
     await client.execute('agg-1', 'process_orquestacion_de_pedidos_event_driven_en_nest_js_y_renderizado_next_js');

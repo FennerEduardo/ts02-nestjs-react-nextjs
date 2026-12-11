@@ -6,13 +6,13 @@ import type { OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsClient }
 
 describe('OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsPanel', () => {
   it('executes a command and lists the resulting event', async () => {
-    const execute = vi.fn().mockResolvedValue({ type: 'CanonicalOrderCreated', aggregateId: 'agg-1', version: 1 });
+    const execute = vi.fn().mockResolvedValue({ type: 'ProcessOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsCompleted', aggregateId: 'agg-1', version: 1 });
     render(<OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsPanel client={{ execute } as unknown as OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsClient} />);
 
     await userEvent.type(screen.getByLabelText('Aggregate id'), 'agg-1');
     await userEvent.click(screen.getByRole('button', { name: 'process_orquestacion_de_pedidos_event_driven_en_nest_js_y_renderizado_next_js' }));
 
-    expect(await screen.findByText('CanonicalOrderCreated v1')).toBeInTheDocument();
+    expect(await screen.findByText('ProcessOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsCompleted v1')).toBeInTheDocument();
   });
 
   it('shows the backend error', async () => {

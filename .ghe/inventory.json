@@ -1,6 +1,6 @@
 {
   "version": "2",
-  "cliVersion": "3.7.0",
+  "cliVersion": "3.8.0",
   "features": {
     "features/order_orchestration.feature": {
       "checksum": "ad59ab0934df1351e38c14dfd6c84c18496b2595c163c08144ed058019df1508",
@@ -8,7 +8,7 @@
         "contracts/order-orchestration/ADR-OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs.md": "fe529f6005656e7adc2e16233197efad085a615f49b0f9ac0c4548e196836a19",
         "contracts/order-orchestration/openapi.json": "1aec1fd081b64e950cdd7245be9f50b5fb36430a7d7815fc47805af56bfdcc97",
         "openapi.json": "4be72318a8248352666935a703f23996bc3d13319825e580518effeae81d2cc3",
-        "contracts.ts": "542e2d3ed8bb2e52f0ca555fe97ceb9180fba40006268cbcb5c6db9160383a49",
+        "contracts.ts": "8184bd6f7bbd1b2a3d76a1835226db26c50b6a70e0e2fecfaaeb740c92ed26e6",
         "contracts/order-orchestration/asyncapi.json": "f95767d032a5cdee4ebc86c078c3f7c617a94c4030303a6d1095ee3d65bf41cb",
         "asyncapi.json": "7daadef72afdede881a9319153b556d2d35874c44e520654a02cb05181e94b72"
       }
@@ -46,9 +46,9 @@
     {
       "filePath": "contracts.ts",
       "type": "contract",
-      "checksum": "542e2d3ed8bb2e52f0ca555fe97ceb9180fba40006268cbcb5c6db9160383a49",
+      "checksum": "8184bd6f7bbd1b2a3d76a1835226db26c50b6a70e0e2fecfaaeb740c92ed26e6",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-01T23:27:23.749Z"
+      "generatedAt": "2026-12-11T01:42:11.402Z"
     },
     {
       "filePath": "contracts/order-orchestration/ADR-OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs.md",
@@ -81,9 +81,9 @@
     {
       "filePath": "docker-compose.yml",
       "type": "config",
-      "checksum": "f5f4e1685f77da80eff47a8f77589d874b2d8249623e7d803b93e6a27f25fc01",
+      "checksum": "2d2d3f752c0391c09ca5bc3c0b4aa54365c3ef450a50256f16ef5ad72fa885ef",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-01T23:27:23.749Z"
+      "generatedAt": "2026-12-11T01:42:11.402Z"
     },
     {
       "filePath": "Dockerfile",
@@ -123,9 +123,9 @@
     {
       "filePath": "frontend/components/OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsPanel.test.tsx",
       "type": "test",
-      "checksum": "2c5c98b8736335f2822e52debb3c73aed51122b465a6d0572524c24d8a9ec716",
+      "checksum": "1166399761f31df946cdcf054701a8f0155cca074c2e9df9b9a55de6adcc376c",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-12-11T01:42:11.402Z"
     },
     {
       "filePath": "frontend/components/OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsPanel.tsx",
@@ -144,9 +144,9 @@
     {
       "filePath": "frontend/lib/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js-client.test.ts",
       "type": "test",
-      "checksum": "912becab419932f6e5d4dbe08c3e1d32a68e7ea2572c19cf88fc9c19ec41c000",
+      "checksum": "66fb214d4a6e99b22c6873097c033f75db7c5bdb8a10db4923c80448d2cf6949",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-26T12:42:06.211Z"
+      "generatedAt": "2026-12-11T01:42:11.402Z"
     },
     {
       "filePath": "frontend/lib/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js-client.ts",
@@ -214,9 +214,9 @@
     {
       "filePath": "package.json",
       "type": "config",
-      "checksum": "02ae0acd237fc67d854b7a72a5806d9b1e1dca3ed9a8e7ed3a132b48ad1d5b6a",
+      "checksum": "69b21963a2a1f787852c3cca127dba27f00fefb4735237c725da25dab15116a9",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-28T09:47:02.624Z"
+      "generatedAt": "2026-12-11T01:42:11.402Z"
     },
     {
       "filePath": "prisma/schema.prisma",
@@ -226,32 +226,18 @@
       "generatedAt": "2026-11-03T13:48:27.038Z"
     },
     {
-      "filePath": "prompts/backend-agent.md",
+      "filePath": "prompts/order-orchestration/brief.md",
       "type": "prompt",
-      "checksum": "ca80773822f888519a27332081f0be879d7bd1bcffa3d7a1db8bab9792f29a59",
+      "checksum": "dbef3270f09aba6ad5d46c342db306ee7d2114a6e3358b39014034ef02710701",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
-    },
-    {
-      "filePath": "prompts/domain-agent.md",
-      "type": "prompt",
-      "checksum": "a57565cb0574caef2d5fc591b81658b43da52189234cfd77a2110fa5325a5e7a",
-      "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
-    },
-    {
-      "filePath": "prompts/qa-agent.md",
-      "type": "prompt",
-      "checksum": "bacf93c36c7459d0a0000a84c30c756598736b167f8486f9370a2ff1927fc41b",
-      "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-12-11T01:42:11.402Z"
     },
     {
       "filePath": "seed.sql",
       "type": "fixture",
-      "checksum": "328bd8dc0eca083d9deaf2ada617a34f81a892c6c54dd87a35e5437d6902a104",
+      "checksum": "a301def1dbd7e0a4a24ae853b60bacb55f7c83c573955e55a8a3e6c356650d26",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-12-11T01:42:11.402Z"
     },
     {
       "filePath": "src/app.module.ts",
@@ -298,16 +284,16 @@
     {
       "filePath": "src/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js/domain/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js.aggregate.spec.ts",
       "type": "test",
-      "checksum": "8cf3b40d825c6b39d761eb7c2aa135561470cd39dd27aadb1cbff9c9142cbde8",
+      "checksum": "d865094bf2780a4841bf83faaa959461c72625a95fc919789a988cf60ee044a0",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-12-11T01:42:11.402Z"
     },
     {
       "filePath": "src/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js/domain/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js.aggregate.ts",
       "type": "test",
-      "checksum": "83abc9e7e31fe165dede37a614e9358b223269edb7be477425c2eeca91bd158d",
+      "checksum": "4337647dbe246b467154d3626d953e5171124ba8997207b2e05d9158de3ddb7b",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-12-11T01:42:11.402Z"
     },
     {
       "filePath": "src/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js.controller.ts",
@@ -347,9 +333,9 @@
     {
       "filePath": "src/runtime/command-service.ts",
       "type": "test",
-      "checksum": "9238c71a05e9ae0f56fc27cd9c9f93218697497fe319a96019e251a7f314205b",
+      "checksum": "dff8750469d9d7b67c43f1a29b0e54105d0ef3bd40bc2942981aa91498e76bb8",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-28T09:47:02.624Z"
+      "generatedAt": "2026-12-11T01:42:11.402Z"
     },
     {
       "filePath": "src/runtime/contract.ts",
@@ -431,16 +417,16 @@
     {
       "filePath": "test/integration/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js.http.int-spec.ts",
       "type": "test",
-      "checksum": "1613bd81eef6e234957980dd0b897cc85b858c5bcbdf6d5057ce11daa22b2c7c",
+      "checksum": "fa579d20f42977a85208e55f704ec6215def573fcf74ce4bd353c77c624dc5df",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-28T09:47:02.624Z"
+      "generatedAt": "2026-12-11T01:42:11.402Z"
     },
     {
       "filePath": "test/integration/runtime.int-spec.ts",
       "type": "test",
-      "checksum": "d3d07cf6ff614d1fcefbe6de3f57915e99cd564e88b4102dc130b9f59c2019e2",
+      "checksum": "952782d741a2579bc373471845ff9e2b2ade7f82c71539c36a1bdc0bfdd8a33c",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-28T09:47:02.624Z"
+      "generatedAt": "2026-12-11T01:42:11.402Z"
     },
     {
       "filePath": "test/steps/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js.steps.ts",

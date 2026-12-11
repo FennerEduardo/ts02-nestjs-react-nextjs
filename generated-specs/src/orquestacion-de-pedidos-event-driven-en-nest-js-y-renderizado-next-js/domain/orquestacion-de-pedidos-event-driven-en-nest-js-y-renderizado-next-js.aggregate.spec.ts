@@ -12,10 +12,10 @@ describe('OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsAggregate', 
     expect(() => new OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsAggregate('')).toThrow(DomainValidationError);
   });
 
-  it('processOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs records CanonicalOrderCreated and bumps the version', () => {
+  it('processOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs records ProcessOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsCompleted and bumps the version', () => {
     const aggregate = new OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsAggregate('agg-1');
     const event = aggregate.processOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs({ id: 'agg-1', payload: { source: 'test' } });
-    expect(event.type).toBe('CanonicalOrderCreated');
+    expect(event.type).toBe('ProcessOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsCompleted');
     expect(event.version).toBe(1);
     expect(aggregate.version).toBe(1);
     expect(aggregate.pendingEvents).toEqual([event]);

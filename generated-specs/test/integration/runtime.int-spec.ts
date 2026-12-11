@@ -15,7 +15,7 @@ const exporter = new InMemorySpanExporter();
 trace.setGlobalTracerProvider(new BasicTracerProvider({ spanProcessors: [new SimpleSpanProcessor(exporter)] }));
 
 const COMMAND = 'process_orquestacion_de_pedidos_event_driven_en_nest_js_y_renderizado_next_js';
-const EVENT = 'CanonicalOrderCreated';
+const EVENT = 'ProcessOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsCompleted';
 /** A payload that passes the command's rules (from the feature's fields). */
 const PAYLOAD: Record<string, unknown> = {};
 const REQUIRED: string[] = [];
@@ -92,7 +92,7 @@ describe('OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs runtime (Po
       const { resourceMetrics } = await reader.collect();
       const all = resourceMetrics.scopeMetrics.flatMap(s => s.metrics);
       const outcomes = all.find(x => x.descriptor.name === 'ghk.commands')?.dataPoints.map(p => p.attributes.outcome) ?? [];
-      expect(outcomes).toEqual(expect.arrayContaining(['created', 'rejected']));
+      expect(outcomes).toEqual(expect.arrayContaining(['created', 'not_found']));
       expect(all.some(x => x.descriptor.name === 'ghk.command.duration' && x.descriptor.unit === 's')).toBe(true);
     } finally {
       metrics.disable();

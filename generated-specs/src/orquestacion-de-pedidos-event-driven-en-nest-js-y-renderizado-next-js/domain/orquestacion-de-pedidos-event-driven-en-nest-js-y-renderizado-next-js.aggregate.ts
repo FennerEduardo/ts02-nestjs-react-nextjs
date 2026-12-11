@@ -2,7 +2,7 @@
 // Pure domain logic: no framework, no I/O. Extend the command handlers with your business rules.
 
 export type OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsState = 'PENDING';
-export type OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsEventType = 'CanonicalOrderCreated' | 'NextjsAppRouterDebeRecibirActualizacinMedianteServerSentEven' | 'OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsProcessed';
+export type OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsEventType = 'ProcessOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsCompleted' | 'CanonicalOrderCreated' | 'NextjsAppRouterDebeRecibirActualizacinMedianteServerSentEven' | 'OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsProcessed';
 
 export interface OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsDomainEvent {
   type: OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsEventType;
@@ -57,7 +57,7 @@ export class OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsAggregate
 
   processOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs(command: OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsCommand): OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsDomainEvent {
     this.assertValid(command);
-    return this.record('CanonicalOrderCreated', command.payload ?? {});
+    return this.record('ProcessOrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsCompleted', command.payload ?? {});
   }
 
   private assertValid(command: OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJsCommand): void {
