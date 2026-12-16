@@ -1,4 +1,5 @@
 {
+  "$schema": "https://unpkg.com/gherkin-ai@3.8/schemas/state/inventory.schema.json",
   "version": "2",
   "cliVersion": "3.8.0",
   "features": {
@@ -18,9 +19,9 @@
     {
       "filePath": ".dockerignore",
       "type": "test",
-      "checksum": "24a2d166089e691663ae1f8440d87dcff0d08b861e09b4becd5d1c8d048c8fae",
+      "checksum": "3fdcf0bac93d478fd1de4f893fbd3e6d61935d5a4e0bbe39232f6f5c0d83e34c",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-12-16T03:43:39.822Z"
     },
     {
       "filePath": ".env.example",
@@ -228,9 +229,9 @@
     {
       "filePath": "prompts/order-orchestration/brief.md",
       "type": "prompt",
-      "checksum": "dbef3270f09aba6ad5d46c342db306ee7d2114a6e3358b39014034ef02710701",
+      "checksum": "c8ab93b1f908565d16a3e50e09ffa4584cb2e5aebcee09ae28d64eb965d4ece0",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-11T01:42:11.402Z"
+      "generatedAt": "2026-12-16T03:43:39.822Z"
     },
     {
       "filePath": "seed.sql",
@@ -429,11 +430,18 @@
       "generatedAt": "2026-12-11T01:42:11.402Z"
     },
     {
+      "filePath": "test/steps/ghk-api.ts",
+      "type": "test",
+      "checksum": "11804db5f5dc457f9ce13004e3d388297507036ba8d60db68c6b1ad358c4aa77",
+      "feature": "features/order_orchestration.feature",
+      "generatedAt": "2026-12-16T03:43:39.822Z"
+    },
+    {
       "filePath": "test/steps/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js.steps.ts",
       "type": "test",
-      "checksum": "e82db0da1463012d2069fc7ee706a3bfe7298e2434462142ce9884f6aae2260d",
+      "checksum": "3d0bebc548fb4c87bc95899fda901d204e92dbc82f810468199841065b4fba1a",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-12-16T03:43:39.822Z"
     },
     {
       "filePath": "tsconfig.build.json",
