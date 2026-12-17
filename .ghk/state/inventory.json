@@ -7,8 +7,8 @@
       "checksum": "ad59ab0934df1351e38c14dfd6c84c18496b2595c163c08144ed058019df1508",
       "contracts": {
         "contracts/order-orchestration/ADR-OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs.md": "fe529f6005656e7adc2e16233197efad085a615f49b0f9ac0c4548e196836a19",
-        "contracts/order-orchestration/openapi.json": "1aec1fd081b64e950cdd7245be9f50b5fb36430a7d7815fc47805af56bfdcc97",
-        "openapi.json": "4be72318a8248352666935a703f23996bc3d13319825e580518effeae81d2cc3",
+        "contracts/order-orchestration/openapi.json": "e6ebcbbb2a2529eea62ef5882006dc5538fb97f79c1756aa4ba745f1a20a2bfd",
+        "openapi.json": "714541c481d354686dc962aa6430258a2a0a8542c15027620c2a1408d55845bd",
         "contracts.ts": "8184bd6f7bbd1b2a3d76a1835226db26c50b6a70e0e2fecfaaeb740c92ed26e6",
         "contracts/order-orchestration/asyncapi.json": "f95767d032a5cdee4ebc86c078c3f7c617a94c4030303a6d1095ee3d65bf41cb",
         "asyncapi.json": "7daadef72afdede881a9319153b556d2d35874c44e520654a02cb05181e94b72"
@@ -68,9 +68,9 @@
     {
       "filePath": "contracts/order-orchestration/openapi.json",
       "type": "openapi",
-      "checksum": "1aec1fd081b64e950cdd7245be9f50b5fb36430a7d7815fc47805af56bfdcc97",
+      "checksum": "e6ebcbbb2a2529eea62ef5882006dc5538fb97f79c1756aa4ba745f1a20a2bfd",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-08T06:47:04.129Z"
+      "generatedAt": "2026-12-17T15:04:54.031Z"
     },
     {
       "filePath": "cucumber.js",
@@ -208,9 +208,9 @@
     {
       "filePath": "openapi.json",
       "type": "openapi",
-      "checksum": "4be72318a8248352666935a703f23996bc3d13319825e580518effeae81d2cc3",
+      "checksum": "714541c481d354686dc962aa6430258a2a0a8542c15027620c2a1408d55845bd",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-08T06:47:04.129Z"
+      "generatedAt": "2026-12-17T15:04:54.031Z"
     },
     {
       "filePath": "package.json",
@@ -299,9 +299,9 @@
     {
       "filePath": "src/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js.controller.ts",
       "type": "test",
-      "checksum": "9d16ddcecdc24c9442f60fe2fdca9ac1cdc4386c018963d8d5a1af6c449a2deb",
+      "checksum": "60dd7413b59c4cb3033d0fdf806dd315c6c80bdf5825c5fbda98188531c76bbd",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-28T09:47:02.624Z"
+      "generatedAt": "2026-12-17T15:04:54.031Z"
     },
     {
       "filePath": "src/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js.module.ts",
@@ -334,16 +334,16 @@
     {
       "filePath": "src/runtime/command-service.ts",
       "type": "test",
-      "checksum": "dff8750469d9d7b67c43f1a29b0e54105d0ef3bd40bc2942981aa91498e76bb8",
+      "checksum": "36c2c7684a31212fbeef88d21cb60e5ee5d22cbee004feb9f986a9ec4de9529f",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-11T01:42:11.402Z"
+      "generatedAt": "2026-12-17T15:04:54.031Z"
     },
     {
       "filePath": "src/runtime/contract.ts",
       "type": "test",
-      "checksum": "021effe9adffc5858bb87351170edda334ce2ed221918568765ff38b2cc4c394",
+      "checksum": "e2ec0c5c58f27a8c9856db784b195ffafae9fb5f99902e52bcb8c47037323ed4",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-11-28T09:47:02.624Z"
+      "generatedAt": "2026-12-17T15:04:54.031Z"
     },
     {
       "filePath": "src/runtime/inbox-consumer.ts",
@@ -390,9 +390,9 @@
     {
       "filePath": "src/runtime/runtime.module.ts",
       "type": "test",
-      "checksum": "b8c12c7513bd1ca94d6e4f7d5f02d137f9f19e581a9c8405ac7b21356b9210ec",
+      "checksum": "d73913005fb743419e0854cca5788df3281fae26e98be0c037b5a53278ae44f6",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-10-25T05:55:45.960Z"
+      "generatedAt": "2026-12-17T15:04:54.031Z"
     },
     {
       "filePath": "src/runtime/saga.ts",
@@ -400,6 +400,20 @@
       "checksum": "f6200104da1c78817893f2c6a52e4c58367c83059e423a39e4747a81421e698b",
       "feature": "features/order_orchestration.feature",
       "generatedAt": "2026-10-25T05:55:45.960Z"
+    },
+    {
+      "filePath": "src/runtime/scheduler.spec.ts",
+      "type": "test",
+      "checksum": "b636ce0c77b2df78a2536b074a5f1473617b9d39c928c5efb389a4a1b7bee620",
+      "feature": "features/order_orchestration.feature",
+      "generatedAt": "2026-12-17T15:04:54.031Z"
+    },
+    {
+      "filePath": "src/runtime/scheduler.ts",
+      "type": "test",
+      "checksum": "99307d9bafb048df88ee2a6d5c33c3d557d4b8cd7e965c767a4d8b7cf178e0eb",
+      "feature": "features/order_orchestration.feature",
+      "generatedAt": "2026-12-17T15:04:54.031Z"
     },
     {
       "filePath": "src/runtime/schema.ts",
@@ -425,16 +439,16 @@
     {
       "filePath": "test/integration/runtime.int-spec.ts",
       "type": "test",
-      "checksum": "952782d741a2579bc373471845ff9e2b2ade7f82c71539c36a1bdc0bfdd8a33c",
+      "checksum": "94cc92afdef23b24c31de9e6c07cb831fb80712af5d782ca5759060628b4fdab",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-11T01:42:11.402Z"
+      "generatedAt": "2026-12-17T15:04:54.031Z"
     },
     {
       "filePath": "test/steps/ghk-api.ts",
       "type": "test",
-      "checksum": "11804db5f5dc457f9ce13004e3d388297507036ba8d60db68c6b1ad358c4aa77",
+      "checksum": "2cff93116d1b1e43273e95de0cce1871a8f23be0c94b2bbc1bfa03580bf933c7",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-16T03:43:39.822Z"
+      "generatedAt": "2026-12-17T15:04:54.031Z"
     },
     {
       "filePath": "test/steps/orquestacion-de-pedidos-event-driven-en-nest-js-y-renderizado-next-js.steps.ts",
