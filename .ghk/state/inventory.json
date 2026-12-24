@@ -1,7 +1,7 @@
 {
-  "$schema": "https://unpkg.com/gherkin-ai@3.8/schemas/state/inventory.schema.json",
+  "$schema": "https://unpkg.com/gherkin-ai@3.9/schemas/state/inventory.schema.json",
   "version": "2",
-  "cliVersion": "3.8.0",
+  "cliVersion": "3.9.0",
   "features": {
     "features/order_orchestration.feature": {
       "checksum": "ad59ab0934df1351e38c14dfd6c84c18496b2595c163c08144ed058019df1508",
@@ -9,7 +9,7 @@
         "contracts/order-orchestration/ADR-OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs.md": "fe529f6005656e7adc2e16233197efad085a615f49b0f9ac0c4548e196836a19",
         "contracts/order-orchestration/openapi.json": "e6ebcbbb2a2529eea62ef5882006dc5538fb97f79c1756aa4ba745f1a20a2bfd",
         "openapi.json": "714541c481d354686dc962aa6430258a2a0a8542c15027620c2a1408d55845bd",
-        "contracts.ts": "8184bd6f7bbd1b2a3d76a1835226db26c50b6a70e0e2fecfaaeb740c92ed26e6",
+        "contracts.ts": "632638027da6fa03252a9feb5788671f5da018168d32453edc09ac34f4ef3b14",
         "contracts/order-orchestration/asyncapi.json": "f95767d032a5cdee4ebc86c078c3f7c617a94c4030303a6d1095ee3d65bf41cb",
         "asyncapi.json": "7daadef72afdede881a9319153b556d2d35874c44e520654a02cb05181e94b72"
       }
@@ -47,9 +47,9 @@
     {
       "filePath": "contracts.ts",
       "type": "contract",
-      "checksum": "8184bd6f7bbd1b2a3d76a1835226db26c50b6a70e0e2fecfaaeb740c92ed26e6",
+      "checksum": "632638027da6fa03252a9feb5788671f5da018168d32453edc09ac34f4ef3b14",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-11T01:42:11.402Z"
+      "generatedAt": "2026-12-24T15:21:43.142Z"
     },
     {
       "filePath": "contracts/order-orchestration/ADR-OrquestacionDePedidosEventDrivenEnNestJsYRenderizadoNextJs.md",
@@ -82,9 +82,9 @@
     {
       "filePath": "docker-compose.yml",
       "type": "config",
-      "checksum": "2d2d3f752c0391c09ca5bc3c0b4aa54365c3ef450a50256f16ef5ad72fa885ef",
+      "checksum": "47dad460a83d2b995e5ed8ed7d4b2c26a890ba97014b702a046541005040864f",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-11T01:42:11.402Z"
+      "generatedAt": "2026-12-24T15:21:43.142Z"
     },
     {
       "filePath": "Dockerfile",
@@ -215,9 +215,9 @@
     {
       "filePath": "package.json",
       "type": "config",
-      "checksum": "69b21963a2a1f787852c3cca127dba27f00fefb4735237c725da25dab15116a9",
+      "checksum": "09214338019121db5edb4ea4d849af83d768bd2c8592af419988f785e39106f8",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-11T01:42:11.402Z"
+      "generatedAt": "2026-12-24T15:21:43.142Z"
     },
     {
       "filePath": "prisma/schema.prisma",
@@ -229,9 +229,9 @@
     {
       "filePath": "prompts/order-orchestration/brief.md",
       "type": "prompt",
-      "checksum": "c8ab93b1f908565d16a3e50e09ffa4584cb2e5aebcee09ae28d64eb965d4ece0",
+      "checksum": "69280f25cc7ec77cd7e2f3d0221a261aedf2d72c8b73976975b4e5d2407fdcf4",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-16T03:43:39.822Z"
+      "generatedAt": "2026-12-24T15:21:43.142Z"
     },
     {
       "filePath": "seed.sql",
@@ -334,16 +334,16 @@
     {
       "filePath": "src/runtime/command-service.ts",
       "type": "test",
-      "checksum": "36c2c7684a31212fbeef88d21cb60e5ee5d22cbee004feb9f986a9ec4de9529f",
+      "checksum": "4e8ac3750ffcc9e67a69f483afda00f4efbf0c297b96596b5c6db9f439548aea",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-17T15:04:54.031Z"
+      "generatedAt": "2026-12-24T15:21:43.142Z"
     },
     {
       "filePath": "src/runtime/contract.ts",
       "type": "test",
-      "checksum": "e2ec0c5c58f27a8c9856db784b195ffafae9fb5f99902e52bcb8c47037323ed4",
+      "checksum": "f7c324c5b320412eb0bc563074a84f80008f31a38da3a8881b1a7752f11ec326",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-17T15:04:54.031Z"
+      "generatedAt": "2026-12-24T15:21:43.142Z"
     },
     {
       "filePath": "src/runtime/inbox-consumer.ts",
@@ -439,9 +439,9 @@
     {
       "filePath": "test/integration/runtime.int-spec.ts",
       "type": "test",
-      "checksum": "94cc92afdef23b24c31de9e6c07cb831fb80712af5d782ca5759060628b4fdab",
+      "checksum": "7b976db5a7e966e015e08bcdaec4b6a59f8ae47df377b7f8b397b9d42ee841f2",
       "feature": "features/order_orchestration.feature",
-      "generatedAt": "2026-12-17T15:04:54.031Z"
+      "generatedAt": "2026-12-24T15:21:43.142Z"
     },
     {
       "filePath": "test/steps/ghk-api.ts",

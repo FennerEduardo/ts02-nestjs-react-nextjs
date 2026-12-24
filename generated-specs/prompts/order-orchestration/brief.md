@@ -1,7 +1,5 @@
 # Orquestación de Pedidos Event-Driven en NestJS y Renderizado Next.js
 
-The developer reads Spanish: write explanations and code comments in Spanish; keep the names the specification uses.
-
 ## Goal
 
 Make the scenarios of `features/order_orchestration.feature` pass in this typescript/nestjs project. The feature file is the contract: reviewers and `ghk converge` measure the code against it, so behaviour it does not describe is out of scope, and a scenario that only passes with a placeholder does not count.
