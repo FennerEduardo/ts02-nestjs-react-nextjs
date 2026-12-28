@@ -1,0 +1,19 @@
+name: Specifications
+on: pull_request
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  gherkin-ai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with: { fetch-depth: 0 }
+      - id: ghk
+        uses: FennerEduardo/gherkin-ai@v3.9.0
+        with:
+          threshold: 70
+          comment: true
+      - if: always()
+        run: echo "result=${{ steps.ghk.outputs.result }} report=${{ steps.ghk.outputs.report }}"
