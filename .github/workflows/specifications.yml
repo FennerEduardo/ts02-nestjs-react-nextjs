@@ -13,7 +13,7 @@ jobs:
       - id: ghk
         uses: FennerEduardo/gherkin-ai@v3.9.0
         with:
-          threshold: 70
+          threshold: 95
           comment: true
       - if: always()
         run: echo "result=${{ steps.ghk.outputs.result }} report=${{ steps.ghk.outputs.report }}"
